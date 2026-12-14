@@ -1,0 +1,37 @@
+{
+  "name": "Weather Themed Backgrounds",
+  "version": "1.0.0",
+  "manifest_version": 3,
+
+    "description": "Adds a red border to all webpages matching mozilla.org.",
+
+   // "icons": {
+   // "48": "icons/border-48.png"
+  //},
+
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "borderify@mozilla.org",
+      "data_collection_permissions": {
+        "required": ["locationInfo"]
+      }
+    }
+  },
+
+  "host_permissions": [
+    "https://api.open-meteo.com/*",
+    "https://ipapi.co/*"
+],
+
+  "content_scripts": [
+    {
+      "matches": ["*://*.mozilla.org/*"],
+      "js": ["borderify.js"]
+    }
+  ],
+
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  }
+  
+}

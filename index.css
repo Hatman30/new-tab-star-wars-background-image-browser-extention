@@ -1,0 +1,138 @@
+body {
+  font-family: Catamaran;
+  background: rgba(37, 33, 33, 0.143);
+  background-color: darkgrey;
+  /*background-image: url(/images/default.webp);*/
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+  background-size: cover;
+  min-height: 100vh;
+  min-width: 100vw;
+  height: 100%;
+  width: 100%;
+  text-align: center;
+  padding: 0px;
+  box-sizing: border-box;
+  --font-color: #fcfcfc;
+  color: var(--font-color);
+  text-shadow: 3px 3px 10px rgb(5, 5, 5), -1px -1px 10px rgb(5, 5, 5);
+  display: flex;
+  flex-direction: column;
+  transition: background-image 1s ease-in-out;
+}
+header,
+main,
+footer {
+  display: flex;
+}
+
+header {
+  justify-content: end;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+main h1 {
+  font-size: 34px;
+}
+
+
+
+.clock-section {
+  width: 335px;
+  font-size: 10rem;
+  margin: auto;
+  position: relative;
+  top: -30px
+}
+
+.weather-details {
+    opacity : 1;
+    margin: auto;
+    position: relative;
+    top: -30px
+}
+
+.weather-details.active {
+    transform: none;
+    margin: auto;
+}
+
+.weather-details > h2:first-child {
+    opacity : 1;
+    margin: auto;
+}
+
+#location {
+    font-size: 1em;
+   
+}
+
+.grid {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+}
+.temperature {
+    display: flex;
+    flex-direction: row;    
+    align-items: center;    
+    gap: 1rem;
+    position: relative;
+    top: -30px
+}
+.temperatureTxt {
+    font-size: 1.2em
+}
+
+#weather-condition-name {
+    font-size: 1.2em
+}
+
+.weather-details > h2:nth-of-type(2) {
+    font-size: 1.rem;
+    text-transform: uppercase;
+    opacity: 1;
+}
+
+
+
+#about .mySocial {
+  background: #ffffffa1;
+  border-radius: 4px;
+}
+#about .mySocial a {
+  display: inline-block;
+  padding: 0 4px;
+}
+.mySocialInfo {
+  font-size: 14px;
+  color: var(--font-color);
+  padding: 4px 10px;
+  border-radius: 2px;
+  margin-bottom: 4px;
+}
+.mySocialInfo a {
+  color: var(--font-color);
+}
+#about .mySocial a i {
+  font-size: 24px;
+}
+#about .mySocial a i.fa-linkedin {
+  color: #0073b0;
+}
+#about .mySocial a i.fa-github {
+  color: #24292e;
+}
+#about .mySocial a i.fa-twitter {
+  color: #1da1f2;
+}
+#about .mySocial a i.fa-medium {
+  color: black;
+}
