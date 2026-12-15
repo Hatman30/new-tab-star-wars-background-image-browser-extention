@@ -19,9 +19,9 @@ After that I found and downloaded the images I wanted to use and wrote the funct
 Finally I made some finishing touches the text to ensure it was readable and looked okay. 
 
 # Tools used in this project
--Firefox
--HTML and CSS
--Java Script
+- Firefox
+- HTML and CSS
+- Java Script
 - Calling APIs (IP API and Open Meteo API)
 
 # How would I improve the project
@@ -31,4 +31,6 @@ Finally I made some finishing touches the text to ensure it was readable and loo
 
 # Preview
 
-![alt text](image-url)
+![alt text](Screenshot From 2026-11-06 13-24-39.png)
+
+![alt text](Screenshot From 2026-11-12 15-30-53.png)
