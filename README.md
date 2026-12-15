@@ -31,6 +31,7 @@ Finally I made some finishing touches the text to ensure it was readable and loo
 
 # Preview
 
-![alt text](Screenshot From 2026-11-06 13-24-39.png)
-
-![alt text](Screenshot From 2026-11-12 15-30-53.png)
+<img width="1914" height="937" alt="Screenshot From 2026-11-06 13-24-39" src="https://github.com/user-attachments/assets/f85d2abb-b064-4c35-8946-e787adf351bb" />
+<img width="1919" height="923" alt="Screenshot From 2026-11-12 15-30-53" src="https://github.com/user-attachments/assets/228c8758-87e5-479f-be66-cda341193d58" />
+<img width="1919" height="923" alt="Screenshot From 2026-11-12 15-34-11" src="https://github.com/user-attachments/assets/2b7ca8bc-92fe-404f-bf28-87017819e165" />
+<img width="1914" height="937" alt="Screenshot From 2026-11-06 13-27-15" src="https://github.com/user-attachments/assets/9c75863e-a40f-4a8a-9b5d-88bfb4758728" />
